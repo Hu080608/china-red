@@ -1,0 +1,8 @@
+# local test artifacts
+_shots/
+__pycache__/
+*.pyc
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
